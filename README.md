@@ -2,6 +2,8 @@
 
 Original HTML5 kite game built for YouTube Playables. Art and sound are generated in code. The Playables SDK is the only network request.
 
+Live demo: https://saurabhsharma912420-cyber.github.io/dusk-thread/
+
 ## Run
 
 Requires Node.js 18 or newer.
