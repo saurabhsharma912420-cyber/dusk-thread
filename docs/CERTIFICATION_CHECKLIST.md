@@ -72,4 +72,4 @@ Built size: `dist/` is 14.7 KiB across 3 files. Largest file is 12.5 KiB. Gzip o
 
 | Item | Status | Note |
 | --- | --- | --- |
-| Official Playables SDK Test Suite | ❌ | Not completed yet. The suite page is HTTPS and cannot iframe `http://127.0.0.1`. Run it again on the public GitHub Pages URL after deploy. Local preview does send the Playables Content-Security-Policy, and the production page loaded the SDK plus the local script and CSS with no blocked assets. |
+| Official Playables SDK Test Suite | ✅ | Ran on 4 Dec 2026 against https://saurabhsharma912420-cyber.github.io/dusk-thread/ in the official suite. All shown checks passed: SDK first, initial bundle 5.71 KiB, `firstFrameReady` before `gameReady`, `gameReady` in 0.339s, cloud save 17 bytes (`{"v":1,"best":10}`), JS heap about 1.4 MiB, `sendScore` accepted 10. |
